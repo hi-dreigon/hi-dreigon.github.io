@@ -1,10 +1,5 @@
 <html>
-<style><link href="style.css.txt" type="text/css" rel="stylesheet">
-
-</style>
-
-<head>
-	
+<link href="style.css" type="text/css" rel="stylesheet">
 
 <embed type="image/png" src="rorororando logo.png" width="700" height="500">
 
@@ -15,6 +10,4 @@
 <h2>Links</h2>
 <p>Books currently in print:</p>
 <a href="https://www.amazon.co.uk/Grimoire-Hugo-Locksmith-J-Rowland/dp/B0CZL99M8H">Book Link</a>
-
-</body>
 </html>
