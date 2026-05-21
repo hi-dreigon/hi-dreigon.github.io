@@ -1,5 +1,7 @@
 <html>
-<link href="style.css" type="text/css" rel="stylesheet">
+<style>
+  <link href="style.css" type="text/css" rel="stylesheet">
+</style>
 
 <embed type="image/png" src="rorororando logo.png" width="300" height="100">
 
