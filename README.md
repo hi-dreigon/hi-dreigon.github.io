@@ -1,4 +1,8 @@
-<html> 
+<html>
+<style><link href="style.css.rtf" type="text/css" rel="stylesheet">
+
+</style>
+
 <head>
 	
 
