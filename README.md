@@ -1,6 +1,6 @@
 <html>
 
-<embed type="image/png" src="rorororando logo.png" width="300" height="100">
+<embed type="image/png" src="rorororando logo.png" width="300" height="200">
 
 <p>
   <link href="style.css" type="text/css" rel="stylesheet">
