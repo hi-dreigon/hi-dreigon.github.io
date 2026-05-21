@@ -1,5 +1,5 @@
 <html>
-<style><link href="style.css.rtf" type="text/css" rel="stylesheet">
+<style><link href="style.css.txt" type="text/css" rel="stylesheet">
 
 </style>
 
