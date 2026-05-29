@@ -24,7 +24,7 @@
 <p> For the sake of not killing the server with large image files, this site uses a pdf format. Simply click on the image map below and that will then load a "pdf portfolio" of similar works. Pretty inspired, eh? </p>
 
 <p>
- <link href='_posts">
+ <link href='_posts/2026-05-29-title.md">
 </p>
 
 <h2>Links</h2>
