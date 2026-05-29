@@ -25,7 +25,7 @@
 
 <h2>Links</h2>
 <p>Books currently in print:</p>
-<a href="https://www.amazon.co.uk/Grimoire-Hugo-Locksmith-J-Rowland/dp/B0CZL99M8H">The Grimoire of Hugo Locksmith (2024)</a>
+<a href="https://www.amazon.co.uk/Grimoire-Hugo-Locksmith-J-Rowland/dp/B0CZL99M8H">The Grimoire of Hugo Locksmith, 2024</a>
 
 </body>
 </html>
