@@ -9,7 +9,7 @@
 <script src=""></script>
 <body>
 
-<embed type="image/png" src="bottle.jpg" width="200" height="200">
+<embed type="image/jpg" src="Bottle.jpg" width="200" height="200">
 
 <div class="">
  <h1>Author & Illustrator</h1>
