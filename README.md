@@ -1,6 +1,22 @@
 <html>
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>Page Title</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="">
+<style>
+</style>
+<script src=""></script>
+<body>
 
 <embed type="image/png" src="rorororando logo.png" width="300" height="200">
+
+<div class="">
+ <h1>This is a Heading</h1>
+ <p>This is a paragraph.</p>
+ <p>This is another paragraph.</p>
+</div>
 
 <p>
   <link href="style.css" type="text/css" rel="stylesheet">
@@ -15,5 +31,5 @@
 <p>Books currently in print:</p>
 <a href="https://www.amazon.co.uk/Grimoire-Hugo-Locksmith-J-Rowland/dp/B0CZL99M8H">Book Link</a>
 
-
+</body>
 </html>
