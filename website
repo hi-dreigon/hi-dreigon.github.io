@@ -23,6 +23,32 @@
 
 <p> For the sake of not killing the server with large image files, this site uses a pdf format. Simply click on the image map below and that will then load a "pdf portfolio" of similar works. Pretty inspired, eh? </p>
 
+<style>
+    .pdf {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+    }
+    .pdf,
+    html,
+    body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    h1,
+    h3 {
+        text-align: center;
+    }
+    h1 {
+        color: green;
+    }
+</style>
+<body>
+    <object class="pdf" 
+            data=
+"print illustration je rowland.pdf"
+            width="800"
+            height="500">
 <p>
  <link href='_posts">
 </p>
