@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="">
 
-<script src=""></script>
 <body>
 
 <embed type="image/jpg" src="Bottle.jpg" width="200" height="200">
