@@ -7,12 +7,13 @@
 
 <body>
 
-<embed type="image/jpg" src="Bottle.jpg" width="200" height="200">
+
 
 <div class="">
  <h1>Author & Illustrator</h1>
 </div>
 
+<embed type="image/jpg" src="Bottle.jpg" width="200" height="200">
 <p>
   <link href="style.css" type="text/css" rel="stylesheet">
 </p>
