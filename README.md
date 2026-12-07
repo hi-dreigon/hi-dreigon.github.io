@@ -10,7 +10,7 @@
 
 
 <div class="">
- <h1>Author & Illustrator</h1>
+ <h3>Author & Illustrator</h3>
 </div>
 
 <embed type="image/jpg" src="Bottle.jpg" width="200" height="200">
