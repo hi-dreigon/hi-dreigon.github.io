@@ -18,7 +18,7 @@
   <link href="style.css" type="text/css" rel="stylesheet">
 </p>
 
-<p>If you would like to work with je, feel free to reach out via email at blankchai@protonmail.com. For my Patreon you can support me and read my writing here. </p>
+<p>If you would like to work with me, feel free to reach out via email at blankchai@protonmail.com. For my Patreon you can support me and read my writing here. </p>
 
 <p> </p>
 
